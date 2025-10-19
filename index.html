@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akizim - Editor de Vídeos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+
+    <audio id="background-audio" loop>
+        <source src="musica_fundo.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+    <div class="video-background-container">
+        <div id="player"></div>
+    </div>
+    <div class="video-overlay"></div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#inicio" class="logo">Akizim</a>
+            <ul class="nav-links">
+                <li><button id="audio-toggle" class="audio-btn"><i class="fas fa-volume-off"></i></button></li>
+                <li><a href="#trabalhos">Trabalhos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <header id="inicio">
+            <div class="header-content">
+                <h1>Construindo <span class="narrativas">Narrativas Visuais</span> que <span class="conectam">Conectam</span> e <span class="impactam">Impactam</span></h1>
+                <p>Com um foco apurado em ritmo, cor e som, eu crio edições que não são apenas vistas, mas sentidas. Vamos dar vida e movimento à sua visão.</p>
+            </div>
+        </header>
+
+        <section id="trabalhos">
+            <h2 class="section-title">Meus <span class="highlight-purple">Trabalhos</span></h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="gameplay">Gameplay</button>
+                <button class="filter-btn" data-filter="anuncio">Anúncio</button>
+                <button class="filter-btn" data-filter="aleatorio">Aleatório</button>
+            </div>
+
+            <div class="portfolio-grid container">
+                
+                <div class="portfolio-card" data-category="gameplay" data-video-id="sFzJgKn_2bI">
+                    <div class="card-header">
+                        <span class="card-title-number">Edição 1</span>
+                    </div>
+                    <div class="card-video-area">
+                        <img src="https://img.youtube.com/vi/sFzJgKn_2bI/hqdefault.jpg" alt="Highlight Épico de Valorant">
+                        <a href="https://youtu.be/shorts/sFzJgKn_2bI" target="_blank" class="youtube-play-button"><i class="fas fa-play"></i></a>
+                    </div>
+                    <div class="card-content">
+                        <h3>Edição de Gameplay</h3>
+                        <p class="card-description">Este projeto foca em ritmo e transições rápidas para criar um highlight dinâmico de gameplay, sincronizado com a música.</p>
+                        <a href="https://youtu.be/shorts/sFzJgKn_2bI" target="_blank" class="btn-watch-youtube"><i class="fab fa-youtube"></i> Assistir no YouTube</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-category="anuncio" data-video-id="6F7-R3w5tLw">
+                    <div class="card-header">
+                        <span class="card-title-number">Edição 2</span>
+                    </div>
+                    <div class="card-video-area">
+                        <img src="https://img.youtube.com/vi/6F7-R3w5tLw/hqdefault.jpg" alt="Criação de Anúncio">
+                        <a href="https://youtu.be/shorts/6F7-R3w5tLw" target="_blank" class="youtube-play-button"><i class="fas fa-play"></i></a>
+                    </div>
+                    <div class="card-content">
+                        <h3>Edição para Anúncio</h3>
+                        <p class="card-description">Desenvolvimento de um anúncio de alta conversão, utilizando técnicas de storytelling e CTA's (chamadas para ação) visuais impactantes.</p>
+                        <a href="https://youtube.com/shorts/6F7-R3w5tLw" target="_blank" class="btn-watch-youtube"><i class="fab fa-youtube"></i> Assistir no YouTube</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card" data-category="aleatorio" data-video-id="VIDEO_ID_ALEATORIO_1">
+                    <div class="card-header">
+                        <span class="card-title-number">Edição 3</span>
+                    </div>
+                    <div class="card-video-area">
+                        <img src="https://img.youtube.com/vi/D1QUND8cnjM/maxresdefault.jpg" alt="Curta Experimental">
+                        <a href="https://youtu.be/D1QUND8cnjM" target="_blank" class="youtube-play-button"><i class="fas fa-play"></i></a>
+                    </div>
+                    <div class="card-content">
+                        <h3>Edição Aleatória</h3>
+                        <p class="card-description">Um projeto pessoal que explora técnicas de edição não convencionais e efeitos visuais criativos para contar uma história única.</p>
+                        <a href="https://youtu.be/VIDEO_ID_ALEATORIO_1" target="_blank" class="btn-watch-youtube"><i class="fab fa-youtube"></i> Assistir no YouTube</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2 class="section-title">Vamos <span class="highlight-purple">Começar</span>?</h2>
+            <p class="contact-text">Transforme suas ideias em vídeos que prendem a atenção. Entre em contato para um orçamento ou para conversarmos sobre seu próximo projeto.</p>
+            <div class="contact-buttons">
+                <a href="https://instagram.com/_igorxyz" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="https://discord.com/users/Igor.7x" target="_blank" class="btn btn-secondary">
+                    <i class="fab fa-discord"></i> Discord
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Script para o Player do YouTube (para o vídeo de fundo)
+        var tag = document.createElement('script');
+        tag.src = "https://www.youtube.com/iframe_api";
+        var firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        var player;
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('player', {
+                // ID DO VÍDEO ATUALIZADO
+                videoId: 'YdqC89JCdXQ', 
+                playerVars: {
+                    'autoplay': 1, 'controls': 0, 'showinfo': 0, 'rel': 0,
+                    'loop': 1, 'playlist': 'YdqC89JCdXQ', 
+                    'mute': 1, 'modestbranding': 1, 'playsinline': 1
+                },
+                events: {
+                    'onReady': onPlayerReady
+                }
+            });
+        }
+        function onPlayerReady(event) {
+            event.target.playVideo();
+            event.target.setLoop(true); 
+        }
+    </script>
+</body>
+</html>

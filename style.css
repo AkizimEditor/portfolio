@@ -1,0 +1,228 @@
+:root {
+    /* Cores principais */
+    --fundo-principal: #1a1a1a; 
+    --fundo-card: #282828;      
+    --roxo-akizim: #6F2DBD;     
+    --amarelo-impacto: #FFD700; 
+    --vermelho-conectam: #FF4D8A; 
+    --branco-texto: #F0F0F0;    
+    --cinza-texto: #B0B0B0;     
+}
+
+/* Reset Básico e Fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo-principal);
+    color: var(--branco-texto);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ---------------------------------
+   VÍDEO DE FUNDO, NAVBAR, HEADER
+--------------------------------- */
+.video-background-container {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -2; overflow: hidden;
+}
+#player {
+    position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: auto; transform: translate(-50%, -50%);
+}
+.video-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.7); z-index: -1;
+}
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8); padding: 15px 0; position: sticky; top: 0; z-index: 1000;
+}
+.navbar .container {
+    display: flex; justify-content: space-between; align-items: center;
+}
+.navbar .logo {
+    font-family: 'Poppins', sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--roxo-akizim); text-decoration: none;
+}
+.navbar .nav-links {
+    list-style: none; display: flex; gap: 30px;
+}
+.navbar .nav-links a {
+    color: var(--cinza-texto); text-decoration: none; font-weight: 500; font-size: 1.1rem; transition: color 0.3s ease;
+}
+.navbar .nav-links a:hover {
+    color: var(--branco-texto);
+}
+header#inicio {
+    min-height: 90vh; display: flex; justify-content: center; align-items: center; text-align: center; padding: 0 5%;
+}
+header#inicio h1 {
+    font-family: 'Poppins', sans-serif; font-size: 4.5rem; line-height: 1.1; margin-bottom: 30px; font-weight: 800;
+}
+header#inicio h1 .narrativas { color: var(--roxo-akizim); }
+header#inicio h1 .conectam { color: var(--vermelho-conectam); }
+header#inicio h1 .impactam { color: var(--amarelo-impacto); }
+header#inicio p {
+    font-size: 1.3rem; color: var(--cinza-texto); max-width: 700px; margin: 0 auto 40px auto;
+}
+
+/* ---------------------------------
+   SEÇÃO TRABALHOS
+--------------------------------- */
+section#trabalhos {
+    padding: 100px 20px; background-color: var(--fundo-principal); display: flex; flex-direction: column; align-items: center;
+}
+.section-title {
+    font-family: 'Poppins', sans-serif; font-size: 2.5rem; font-weight: 700; margin-bottom: 60px;
+}
+.section-title .highlight-purple {
+    color: var(--roxo-akizim);
+}
+.filter-buttons {
+    margin-bottom: 50px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;
+}
+.filter-btn {
+    background-color: var(--fundo-card); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--cinza-texto); padding: 10px 25px; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; border-radius: 6px; font-family: 'Inter', sans-serif;
+}
+.filter-btn:hover, .filter-btn.active {
+    background-color: var(--roxo-akizim); color: var(--branco-texto); border-color: var(--roxo-akizim);
+}
+.portfolio-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; width: 100%;
+}
+
+/* Estilização dos Cards */
+.portfolio-card {
+    background-color: var(--fundo-card); border-radius: 12px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4); transition: transform 0.3s ease, box-shadow 0.3s ease; display: flex; flex-direction: column; text-align: left;
+}
+.portfolio-card:hover {
+    transform: translateY(-8px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 15px var(--amarelo-impacto);
+}
+
+/* Estilo do Header SIMPLIFICADO */
+.card-header {
+    display: flex;
+    justify-content: flex-start; /* Alinha Edição 1, 2, 3 à esquerda */
+    align-items: center;
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.card-title-number {
+    font-size: 0.9rem;
+    color: var(--cinza-texto);
+    font-weight: 600;
+}
+/* FIM Estilo do Header SIMPLIFICADO */
+
+.card-video-area {
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
+}
+.card-video-area img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.youtube-play-button {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: var(--vermelho-conectam); font-size: 4rem; transition: transform 0.3s ease, color 0.3s ease; text-shadow: 0 0 20px rgba(255, 77, 138, 0.6);
+}
+.youtube-play-button:hover {
+    transform: translate(-50%, -50%) scale(1.1); color: var(--amarelo-impacto);
+}
+.card-content {
+    padding: 20px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between;
+}
+.card-content h3 {
+    font-family: 'Poppins', sans-serif; font-size: 1.5rem; color: var(--branco-texto); margin-bottom: 10px; line-height: 1.3;
+}
+.card-description {
+    font-size: 1rem; color: var(--cinza-texto); margin-bottom: 20px; flex-grow: 1;
+}
+.btn-watch-youtube {
+    display: flex; align-items: center; justify-content: center; gap: 8px; background-color: #FF0000; color: var(--branco-texto); text-decoration: none; padding: 12px 15px; border-radius: 6px; font-weight: 600; transition: background-color 0.3s ease, transform 0.3s ease; font-size: 1rem;
+}
+.btn-watch-youtube:hover {
+    background-color: #CC0000; transform: translateY(-2px);
+}
+.hidden {
+    display: none;
+}
+
+/* ---------------------------------
+   SEÇÃO CONTATO (Centralizada)
+--------------------------------- */
+section#contato {
+    background-color: var(--fundo-card); padding: 100px 20px; text-align: center;
+}
+section#contato .section-title {
+    margin-bottom: 40px;
+}
+.contact-text {
+    font-size: 1.2rem; color: var(--cinza-texto); max-width: 700px; margin: 0 auto 50px auto;
+}
+.contact-buttons {
+    display: flex; gap: 25px; flex-wrap: wrap; justify-content: center;
+}
+.btn {
+    padding: 14px 30px; font-family: 'Inter', sans-serif; font-size: 1.1rem; text-decoration: none; border-radius: 8px; transition: all 0.3s ease; display: flex; align-items: center; gap: 10px; font-weight: 600;
+}
+.btn-primary {
+    background-color: var(--roxo-akizim); color: var(--branco-texto); border: 2px solid var(--roxo-akizim); box-shadow: 0 0 15px rgba(111, 45, 189, 0.4);
+}
+.btn-primary:hover {
+    background-color: transparent; color: var(--roxo-akizim); box-shadow: 0 0 20px var(--roxo-akizim);
+}
+.btn-secondary {
+    background-color: transparent; color: var(--amarelo-impacto); border: 2px solid var(--amarelo-impacto); box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+.btn-secondary:hover {
+    background-color: var(--amarelo-impacto); color: var(--fundo-principal); box-shadow: 0 0 20px var(--amarelo-impacto);
+}
+
+/* ---------------------------------
+   RESPONSIVIDADE (Celular)
+--------------------------------- */
+@media (max-width: 768px) {
+    header#inicio h1 { font-size: 2.5rem; }
+    header#inicio p { font-size: 1rem; }
+    .navbar .nav-links { display: none; }
+    .navbar .container { justify-content: center; }
+    .section-title { font-size: 2rem; margin-bottom: 40px; }
+    .filter-buttons { gap: 10px; }
+    .filter-btn { padding: 8px 15px; font-size: 0.9rem; }
+    .portfolio-grid { grid-template-columns: 1fr; gap: 30px; }
+    .portfolio-card { max-width: 450px; margin: 0 auto; }
+    .card-content h3 { font-size: 1.3rem; }
+    .card-description { font-size: 0.9rem; }
+    .contact-text { font-size: 1rem; }
+    .btn { padding: 10px 20px; font-size: 1rem; }
+}/* ESTILO PARA O BOTÃO DE ÁUDIO */
+.audio-btn {
+    background: none;
+    border: none;
+    color: var(--cinza-texto); /* Cor do ícone */
+    font-size: 1.3rem;
+    cursor: pointer;
+    padding: 0;
+    margin-right: 15px; /* Distância das outras nav-links */
+    transition: color 0.3s ease;
+    vertical-align: middle;
+}
+.audio-btn:hover {
+    color: var(--branco-texto);
+}
+/* Alinhamento do botão com os links (Ajuste o ul.nav-links no CSS principal se necessário) */
+.navbar .nav-links {
+    display: flex;
+    align-items: center; /* Garante que o ícone e os links fiquem alinhados verticalmente */
+    gap: 30px; 
+}
+/* FIM ESTILO PARA O BOTÃO DE ÁUDIO */
